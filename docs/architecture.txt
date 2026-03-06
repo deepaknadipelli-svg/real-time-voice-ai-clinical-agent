@@ -1,0 +1,18 @@
+
+Voice AI Architecture
+
+User Speech
+   ↓
+Streaming STT
+   ↓
+Language Detection
+   ↓
+LLM Agent + Tool Calling
+   ↓
+Scheduler Service
+   ↓
+Memory Store (Redis)
+   ↓
+TTS Engine
+   ↓
+Voice Response

@@ -1,0 +1,50 @@
+
+body{
+font-family: Inter, sans-serif;
+background: linear-gradient(135deg,#eef2ff,#dbeafe);
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.app{
+text-align:center;
+}
+
+.voice-card{
+background:white;
+padding:30px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+width:420px;
+}
+
+input{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #ddd;
+margin-bottom:12px;
+}
+
+button{
+background:#4f46e5;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+}
+
+button:hover{
+background:#4338ca;
+}
+
+.response{
+margin-top:15px;
+font-weight:500;
+color:#333;
+}
